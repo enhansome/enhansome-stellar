@@ -180,7 +180,7 @@
                 "id": 118758582,
                 "language": "Swift",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:00:52Z",
+                "last_commit": "2026-11-29T22:20:16Z",
                 "open_issues": 0,
                 "owner": "Soneso",
                 "repo": "stellar-ios-mac-sdk",
@@ -242,7 +242,7 @@
                 "id": 274342651,
                 "language": "Dart",
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:27:01Z",
+                "last_commit": "2026-11-29T22:34:17Z",
                 "open_issues": 0,
                 "owner": "Soneso",
                 "repo": "stellar_flutter_sdk",
@@ -804,7 +804,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:31:52.306Z",
+    "last_updated": "2026-11-29T22:47:00.470Z",
     "original_repository_info": {
       "archived": false,
       "description": "👨‍🚀 A curated list of Stellar applications, blog posts, educational resources, tools, and more. ",
